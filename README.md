@@ -109,6 +109,44 @@ are specific to the tested environment and are not a universal blocking rate.
 
 ---
 
+### [NetSentinel](https://github.com/aminex123/netsentinel)
+
+![Go](https://img.shields.io/badge/Engine-Go-00ADD8?logo=go)
+![React](https://img.shields.io/badge/Dashboard-React-61DAFB?logo=react&logoColor=white)
+![SQLite](https://img.shields.io/badge/Storage-SQLite-003B57?logo=sqlite)
+![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)
+![Stars](https://img.shields.io/github/stars/aminex123/netsentinel)
+![Forks](https://img.shields.io/github/forks/aminex123/netsentinel)
+
+A Linux-first, privacy-focused network security monitoring toolkit
+written in Go, designed to detect suspicious LAN activity through passive
+packet analysis, device inventory and evidence-based incident correlation.
+
+| Capability | Implementation |
+|---|---|
+| Packet Analysis | Ethernet, VLAN, ARP, DHCPv4, IPv4/IPv6, TCP/UDP, ICMP and optional DNS metadata |
+| Threat Detection | 13 configurable rules for ARP anomalies, gateway impersonation, rogue DHCP, IP conflicts and more |
+| Network Intelligence | Device inventory, IP-to-MAC binding history and evidence-based topology |
+| Incident Management | Event correlation, alert deduplication and incident lifecycle |
+| Monitoring | Embedded React dashboard with REST API and real-time SSE |
+| Capture Modes | Offline PCAP/PCAPNG replay and libpcap-based live capture |
+| Privacy Model | Local processing, payload-free observations and bounded storage |
+| Performance | 6,219 packets/second across 1 million synthetic ARP packets with zero reported drops |
+| Quality Assurance | Regression, race, parser fuzz and dependency security checks |
+| Architecture | Go, TypeScript, React and SQLite WAL with bounded transaction batching |
+
+**Project status:** Experimental defensive network monitoring software.
+
+NetSentinel detects suspicious indicators rather than automatically blocking
+attacks. The reported benchmark measures offline replay on macOS ARM64;
+Linux live capture and privilege separation remain pending validation or implementation.
+
+[Explore Repository](https://github.com/aminex123/netsentinel)
+ · [Report an Issue](https://github.com/aminex123/netsentinel/issues)
+ · [Contribute](https://github.com/aminex123/netsentinel/pulls)
+
+---
+
 ## Technical Skills
 
 ### Cybersecurity & Security Engineering
