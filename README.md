@@ -35,7 +35,7 @@ and production observability.
 
 ---
 
-## Featured Open-Source Project
+## Featured Open-Source Projects
 
 ### [TenantGuard](https://github.com/aminex123/tenantguard)
 
@@ -71,6 +71,41 @@ It does not replace application-level access control.
 [Explore Repository](https://github.com/aminex123/tenantguard)
  · [Report an Issue](https://github.com/aminex123/tenantguard/issues)
  · [Contribute](https://github.com/aminex123/tenantguard/pulls)
+
+---
+
+### [BrowserGuard](https://github.com/aminex123/browserguard)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?logo=javascript)
+![Chromium](https://img.shields.io/badge/Chromium-Manifest_V3-4285F4?logo=googlechrome&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?logo=nodedotjs)
+![Stars](https://img.shields.io/github/stars/aminex123/browserguard)
+![Forks](https://img.shields.io/github/forks/aminex123/browserguard)
+
+A privacy-first browser security toolkit for Chromium that combines
+real-time threat detection, network filtering, sensitive-data exposure
+alerts, and opt-in HTTP request interception.
+
+| Capability | Implementation |
+|---|---|
+| Browser Security | Phishing and malicious-domain blocking |
+| Data Protection | Local detection of potential credential and sensitive-data leakage |
+| Network Filtering | Advertisement and tracker blocking with automatic rule updates |
+| Traffic Inspection | Opt-in request interception, modification and export |
+| Security Monitoring | Searchable, categorized security activity history |
+| Privacy Model | Local processing, sanitized logs and recording disabled by default |
+| Quality Assurance | 21 passing automated regression tests (publication verification) |
+| Benchmark | 97/100 on live AdBlock Tester in an isolated Chromium profile |
+| Architecture | Manifest V3 extension with an optional authenticated Node.js collector |
+
+**Project status:** Experimental browser security software.
+
+Leakage detection is passive, not guaranteed prevention. Benchmark results
+are specific to the tested environment and are not a universal blocking rate.
+
+[Explore Repository](https://github.com/aminex123/browserguard)
+ · [Report an Issue](https://github.com/aminex123/browserguard/issues)
+ · [Contribute](https://github.com/aminex123/browserguard/pulls)
 
 ---
 
